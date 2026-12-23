@@ -1,0 +1,15 @@
+C:\Users\hp\source\repos\assignment 11\assignment 11\bin\Debug\net10.0\assignment 11.exe
+C:\Users\hp\source\repos\assignment 11\assignment 11\bin\Debug\net10.0\assignment 11.deps.json
+C:\Users\hp\source\repos\assignment 11\assignment 11\bin\Debug\net10.0\assignment 11.runtimeconfig.json
+C:\Users\hp\source\repos\assignment 11\assignment 11\bin\Debug\net10.0\assignment 11.dll
+C:\Users\hp\source\repos\assignment 11\assignment 11\bin\Debug\net10.0\assignment 11.pdb
+C:\Users\hp\source\repos\assignment 11\assignment 11\obj\Debug\net10.0\assignment 11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\source\repos\assignment 11\assignment 11\obj\Debug\net10.0\assignment 11.AssemblyInfoInputs.cache
+C:\Users\hp\source\repos\assignment 11\assignment 11\obj\Debug\net10.0\assignment 11.AssemblyInfo.cs
+C:\Users\hp\source\repos\assignment 11\assignment 11\obj\Debug\net10.0\assignment 11.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\assignment 11\assignment 11\obj\Debug\net10.0\assignment 11.dll
+C:\Users\hp\source\repos\assignment 11\assignment 11\obj\Debug\net10.0\refint\assignment 11.dll
+C:\Users\hp\source\repos\assignment 11\assignment 11\obj\Debug\net10.0\assignment 11.pdb
+C:\Users\hp\source\repos\assignment 11\assignment 11\obj\Debug\net10.0\assignment 11.genruntimeconfig.cache
+C:\Users\hp\source\repos\assignment 11\assignment 11\obj\Debug\net10.0\ref\assignment 11.dll
+C:\Users\hp\source\repos\assignment 11\assignment 11\obj\Debug\net10.0\assignme.4EB26105.Up2Date
